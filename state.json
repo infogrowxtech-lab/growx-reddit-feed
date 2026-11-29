@@ -2,6 +2,13 @@
   "start_date": "2026-11-14",
   "feed": [
     {
+      "id": "1013-20261129171454",
+      "title": "H-1B layoff: things to check quickly (general info, not legal advice)",
+      "subreddit": "u_Growx_Tech",
+      "body": "If you're on H-1B and get laid off, time matters. General things people discuss with their attorneys:<br><br>- Your exact last day of employment (the date matters for any grace period).<br>- Your options: new employer filing, change of status, or other paths - this depends on your case.<br>- Collect documents: pay stubs, I-797, offer letters, termination letter.<br>- Tell your network immediately. Referrals move faster than applications.<br>- Speak to an immigration attorney as early as possible.<br><br>Stay calm, act fast, and get professional advice for your situation.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
+      "date": "Sun, 29 Nov 2026 17:14:54 +0530"
+    },
+    {
       "id": "1012-20261128161541",
       "title": "A 4-week plan to get interview-ready for mid-level IT roles",
       "subreddit": "u_Growx_Tech",
@@ -101,8 +108,8 @@
     }
   ],
   "month": "2026-11",
-  "month_count": 14,
+  "month_count": 15,
   "date": "2026-11-29",
-  "posted_today": 0,
+  "posted_today": 1,
   "target": 1
 }
