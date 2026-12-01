@@ -70,7 +70,7 @@ def main():
         if state.get("month") != month:
             state.update(month=month, month_count=0)
         left = MONTHLY_CAP - state["month_count"]
-        target = 1 if age < WARMUP_DAYS else random.choice([0, 1, 1, 1, 2])
+        target = 1 if age < WARMUP_DAYS else random.choice([1, 1, 1, 2])
         state.update(date=today, posted_today=0, target=max(0, min(target, left)))
 
     # runs every ~2h between 08:30 and 22:30 IST; GitHub may delay or skip some runs
