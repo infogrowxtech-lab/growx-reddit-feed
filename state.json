@@ -2,6 +2,13 @@
   "start_date": "2026-11-14",
   "feed": [
     {
+      "id": "1016-20261203101740",
+      "title": "How to research which companies actually sponsor (free methods)",
+      "subreddit": "u_Growx_Tech",
+      "body": "Instead of guessing, use public data:<br><br>- Public LCA disclosure data (from the US Department of Labor) shows which employers filed for which roles and salaries.<br>- H-1B employer data hubs show petition history by employer.<br>- LinkedIn: search for people with your target title at a company and see if they studied abroad - a rough signal.<br>- Glassdoor / Blind discussions about sponsorship policy (treat as anecdotal).<br><br>Build a shortlist from data, then focus your networking there. Much better hit rate than applying everywhere.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
+      "date": "Thu, 03 Dec 2026 10:17:40 +0530"
+    },
+    {
       "id": "1015-20261202191340",
       "title": "Recruiter POV: what they actually check in the first 10 seconds",
       "subreddit": "u_Growx_Tech",
@@ -122,8 +129,8 @@
     }
   ],
   "month": "2026-12",
-  "month_count": 2,
-  "date": "2026-12-02",
-  "posted_today": 2,
-  "target": 2
+  "month_count": 3,
+  "date": "2026-12-03",
+  "posted_today": 1,
+  "target": 1
 }
