@@ -2,6 +2,13 @@
   "start_date": "2026-11-14",
   "feed": [
     {
+      "id": "1017-20261204191356",
+      "title": "Interview tip: how to explain a gap in your resume",
+      "subreddit": "u_Growx_Tech",
+      "body": "Gaps happen - visa transitions, layoffs, family, study. How to handle it:<br><br>- Keep it short and honest: one sentence on why.<br>- Focus on what you did during the gap: courses, certifications, projects, freelancing.<br>- Move the conversation forward: \"That's why I'm excited about this role.\"<br><br>Never lie about dates. Background checks catch it, and honesty builds trust.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
+      "date": "Fri, 04 Dec 2026 19:13:56 +0530"
+    },
+    {
       "id": "1016-20261203101740",
       "title": "How to research which companies actually sponsor (free methods)",
       "subreddit": "u_Growx_Tech",
@@ -129,8 +136,8 @@
     }
   ],
   "month": "2026-12",
-  "month_count": 3,
+  "month_count": 4,
   "date": "2026-12-04",
-  "posted_today": 0,
+  "posted_today": 1,
   "target": 1
 }
