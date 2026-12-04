@@ -2,6 +2,13 @@
   "start_date": "2026-11-14",
   "feed": [
     {
+      "id": "1018-20261205051452",
+      "title": "Free ways to build US experience while job hunting on OPT",
+      "subreddit": "u_Growx_Tech",
+      "body": "A few ideas people use to stay active (check with your DSO that any activity meets OPT rules for your case):<br><br>- Open-source contributions with a visible track record<br>- Volunteering for nonprofits that need tech help, in a role related to your degree<br>- Freelance/contract work in your field (confirm how to document it)<br>- Building and shipping a small product with real users<br>- Certifications relevant to your target role (AWS, Azure, etc.)<br><br>Documenting what you do matters - keep records of dates, hours and responsibilities.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
+      "date": "Sat, 05 Dec 2026 05:14:52 +0530"
+    },
+    {
       "id": "1017-20261204191356",
       "title": "Interview tip: how to explain a gap in your resume",
       "subreddit": "u_Growx_Tech",
@@ -136,8 +143,8 @@
     }
   ],
   "month": "2026-12",
-  "month_count": 4,
-  "date": "2026-12-04",
+  "month_count": 5,
+  "date": "2026-12-05",
   "posted_today": 1,
-  "target": 1
+  "target": 2
 }
