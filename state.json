@@ -2,6 +2,13 @@
   "start_date": "2026-11-14",
   "feed": [
     {
+      "id": "1021-20261207183009",
+      "title": "How to tailor one resume to five different job descriptions in 20 minutes",
+      "subreddit": "u_Growx_Tech",
+      "body": "Sending the same resume everywhere is one of the most common reasons applications go quiet. You don't need to rewrite it each time. Here is a quick system.<br><br>1. Keep a master resume with every project, tool and achievement you have, even if it runs three pages.<br>2. For each job description, highlight the top five skills or tools that appear more than once.<br>3. Reorder your summary line so the first three keywords match those skills, but only if you genuinely have them.<br>4. Move the most relevant project to the top of each role section.<br>5. Remove bullets that have nothing to do with the role. Shorter and focused beats long and generic.<br>6. Check that tool names match the posting exactly, for example \"Amazon Web Services\" vs \"AWS\". Use both if space allows.<br>7. Save each version with the company name so you know what you sent before the interview.<br><br>After a few rounds you will have three or four base versions (for example backend, data, cloud) that need only light edits.<br><br>Never add skills you can't discuss confidently in an interview. Tailoring is about emphasis, not invention.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
+      "date": "Mon, 07 Dec 2026 18:30:09 +0530"
+    },
+    {
       "id": "1020-20261206170953",
       "title": "The follow-up email after an interview (template)",
       "subreddit": "u_Growx_Tech",
@@ -133,18 +140,11 @@
       "subreddit": "h1b",
       "body": "Getting not-selected is stressful. A practical checklist that has helped people we work with:<br><br>- Write down your exact OPT / STEM OPT end date and any unemployment-day limits that apply to you. Confirm the rules with your DSO - don't rely on forum posts.<br>- Ask your employer early whether they will file again next year.<br>- Consider roles at cap-exempt employers (universities and certain affiliated nonprofits/research orgs) - confirm cap-exempt status with an attorney.<br>- Keep your resume updated now, not when you're in a hurry.<br>- Build a list of 30-50 target companies with a history of sponsorship (public LCA data helps here).<br>- Talk to an immigration attorney about your specific options.<br><br>What else would you add for someone in this situation?<br><br>\u2014 Growx Tech IT (we help OPT &amp; H-1B IT professionals with resumes, interview prep and US job search). Not legal advice.",
       "date": "Tue, 17 Nov 2026 19:13:27 +0530"
-    },
-    {
-      "id": "1001-202611161346",
-      "title": "7 resume mistakes that get OPT candidates rejected in 6 seconds",
-      "subreddit": "u_Growx_Tech",
-      "body": "Recruiters skim a resume in seconds. These are the mistakes we fix most often:<br><br>1. No clear target role at the top (e.g. \"Java Backend Developer\").<br>2. Responsibilities instead of results. \"Worked on APIs\" vs \"Built 12 REST APIs used by 40k users\".<br>3. Tech skills buried at the bottom - put the stack recruiters search for near the top.<br>4. 3-4 page resumes. 1 page for &lt;5 years, 2 max.<br>5. Fancy templates that ATS can't read (tables, columns, icons).<br>6. Same resume for every job. Mirror 5-6 keywords from each job description.<br>7. Visa status confusion. Be clear and honest when asked about work authorization.<br><br>---<br>Growx Tech IT helps OPT &amp; H-1B IT professionals land US jobs: resume makeovers, interview prep and weekly visa + job-market explainers.<br>Free profile review: hi@growxtech-it.us | growxtech-it.in<br>Follow u/Growx_Tech for daily tips. (Not legal advice.)",
-      "date": "Mon, 16 Nov 2026 13:46:37 +0530"
     }
   ],
   "month": "2026-12",
-  "month_count": 7,
+  "month_count": 8,
   "date": "2026-12-07",
-  "posted_today": 0,
+  "posted_today": 1,
   "target": 2
 }
