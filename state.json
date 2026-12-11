@@ -2,6 +2,13 @@
   "start_date": "2026-11-14",
   "feed": [
     {
+      "id": "1026-20261211191330",
+      "title": "How to write a LinkedIn headline that recruiters actually search for",
+      "subreddit": "u_Growx_Tech",
+      "body": "Recruiters search LinkedIn using keywords. Your headline is one of the most visible fields, so make it searchable instead of vague.<br><br>A simple formula: Role | Core skills | Domain or specialty<br><br>Examples of structure:<br>- Java Backend Developer | Spring Boot, Microservices, AWS | Fintech<br>- Data Analyst | SQL, Python, Power BI | Healthcare data<br>- QA Automation Engineer | Selenium, Cypress, API Testing<br><br>Avoid:<br>- Only \"Seeking opportunities\" or \"Open to work\" with no role or skills<br>- Long lists of every tool you have touched<br>- Buzzwords like \"passionate\" or \"ninja\" that nobody searches for<br><br>Other quick checks:<br>- Use the same job title wording that appears in postings you want.<br>- Make sure the skills section contains those same keywords.<br>- Keep the headline consistent with your resume so the story matches.<br><br>Whether to mention visa status in your headline is a personal choice. Many people leave it out and address work authorization questions honestly when asked during the process.<br><br>Update your headline whenever your target role changes.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
+      "date": "Fri, 11 Dec 2026 19:13:30 +0530"
+    },
+    {
       "id": "1025-20261210191344",
       "title": "How to prepare for a SQL interview round in one week",
       "subreddit": "u_Growx_Tech",
@@ -133,18 +140,11 @@
       "subreddit": "u_Growx_Tech",
       "body": "Recruiters search LinkedIn every day. Make sure they can find you:<br><br>- Headline = target role + key stack (e.g. \"Data Engineer | Python, Spark, AWS\")<br>- Location set to where you want to work<br>- \"Open to work\" visible to recruiters only (if you prefer)<br>- About section: 3-4 lines on what you do and results you've delivered<br>- Skills section filled with the exact keywords from job posts<br>- 1-2 posts a month about what you're learning or building<br>- Custom URL (linkedin.com/in/yourname)<br><br>Small changes, big difference in recruiter messages.<br><br>---<br>Growx Tech IT helps OPT &amp; H-1B IT professionals land US jobs: resume makeovers, interview prep and weekly visa + job-market explainers.<br>Free profile review: hi@growxtech-it.us | growxtech-it.in<br>Follow u/Growx_Tech for daily tips. (Not legal advice.)",
       "date": "Sun, 22 Nov 2026 19:13:44 +0530"
-    },
-    {
-      "id": "1006-20261121191335",
-      "title": "Things I wish international students knew before starting the US job search",
-      "subreddit": "f1visa",
-      "body": "From talking to many F-1 / OPT students, the same lessons come up again and again:<br><br>1. Start networking in your first semester, not your last.<br>2. Internships (CPT) matter more than GPA for most IT roles - check CPT rules with your DSO.<br>3. Career fair resumes should be 1 page and tailored to the role type.<br>4. Learn the basics of OPT and STEM OPT timelines early so deadlines don't surprise you.<br>5. Practice behavioral interviews - many technically strong candidates fail here.<br>6. Keep every document organized in one folder (I-20s, EAD, offer letters).<br><br>Anything you'd add for incoming students?<br><br>\u2014 Growx Tech IT (we help OPT &amp; H-1B IT professionals with resumes, interview prep and US job search). Not legal advice.",
-      "date": "Sat, 21 Nov 2026 19:13:35 +0530"
     }
   ],
   "month": "2026-12",
-  "month_count": 12,
+  "month_count": 13,
   "date": "2026-12-11",
-  "posted_today": 0,
+  "posted_today": 1,
   "target": 1
 }
