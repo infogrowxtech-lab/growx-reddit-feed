@@ -2,6 +2,13 @@
   "start_date": "2026-11-14",
   "feed": [
     {
+      "id": "1027-20261212191429",
+      "title": "How to talk about a project in an interview without rambling",
+      "subreddit": "u_Growx_Tech",
+      "body": "Interviewers often say \"Walk me through a project you worked on.\" Many candidates either go too deep into details or stay too vague. A simple structure helps.<br><br>1. Context (two sentences): what the product or system was and who used it.<br>2. Your role: what you personally owned, not just what the team did.<br>3. The technical approach: main tools, architecture and one key decision you made and why.<br>4. A challenge: something that went wrong or was hard, and how you handled it.<br>5. The result: what changed because of the work.<br>6. Reflection: what you would do differently now.<br><br>Aim for about two minutes, then pause and let the interviewer pick what to dig into.<br><br>Prep tips:<br>- Pick two projects and practice each out loud a few times.<br>- Draw a quick architecture sketch beforehand so you can explain it clearly.<br>- Be honest about team versus individual work. Interviewers notice when \"we\" and \"I\" get mixed up.<br>- Prepare for follow-ups like scaling, testing and trade-offs.<br><br>Clear structure makes you sound confident even when the project was small.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
+      "date": "Sat, 12 Dec 2026 19:14:29 +0530"
+    },
+    {
       "id": "1026-20261211191330",
       "title": "How to write a LinkedIn headline that recruiters actually search for",
       "subreddit": "u_Growx_Tech",
@@ -133,18 +140,11 @@
       "subreddit": "u_Growx_Tech",
       "body": "Most behavioral questions can be answered with 6-8 prepared stories. Have one ready for each:<br><br>1. A project you're proud of (impact + numbers)<br>2. A conflict with a teammate and how you resolved it<br>3. A mistake you made and what you changed after<br>4. A time you learned something new quickly<br>5. A tight deadline you met (or missed, and why)<br>6. A time you disagreed with a decision<br>7. A time you helped someone else succeed<br><br>Write each in STAR format (Situation, Task, Action, Result), keep each under 2 minutes, and always end with the result. Then map them to the company's values.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
       "date": "Mon, 23 Nov 2026 17:38:14 +0530"
-    },
-    {
-      "id": "1007-20261122191344",
-      "title": "LinkedIn profile checklist for international IT job seekers",
-      "subreddit": "u_Growx_Tech",
-      "body": "Recruiters search LinkedIn every day. Make sure they can find you:<br><br>- Headline = target role + key stack (e.g. \"Data Engineer | Python, Spark, AWS\")<br>- Location set to where you want to work<br>- \"Open to work\" visible to recruiters only (if you prefer)<br>- About section: 3-4 lines on what you do and results you've delivered<br>- Skills section filled with the exact keywords from job posts<br>- 1-2 posts a month about what you're learning or building<br>- Custom URL (linkedin.com/in/yourname)<br><br>Small changes, big difference in recruiter messages.<br><br>---<br>Growx Tech IT helps OPT &amp; H-1B IT professionals land US jobs: resume makeovers, interview prep and weekly visa + job-market explainers.<br>Free profile review: hi@growxtech-it.us | growxtech-it.in<br>Follow u/Growx_Tech for daily tips. (Not legal advice.)",
-      "date": "Sun, 22 Nov 2026 19:13:44 +0530"
     }
   ],
   "month": "2026-12",
-  "month_count": 13,
+  "month_count": 14,
   "date": "2026-12-12",
-  "posted_today": 0,
+  "posted_today": 1,
   "target": 1
 }
