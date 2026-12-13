@@ -2,6 +2,13 @@
   "start_date": "2026-11-14",
   "feed": [
     {
+      "id": "1028-20261213191421",
+      "title": "Cover letters for IT roles: when to write one and a simple structure",
+      "subreddit": "u_Growx_Tech",
+      "body": "Many IT applications don't require a cover letter, but a short one can help when the application asks for it, when you are changing domains, or when you have a referral.<br><br>Keep it under 250 words. Simple structure:<br><br>Paragraph 1: the role you are applying for and one sentence on why this company or team interests you specifically.<br><br>Paragraph 2: two relevant achievements that match the job description. Mention tools and outcomes briefly.<br><br>Paragraph 3: a short closing that shows interest in a conversation, and thanks the reader.<br><br>Things to avoid:<br>- Repeating your full resume<br>- Generic lines that could apply to any company<br>- Overly long paragraphs about your background story<br><br>Small details that help:<br>- Address it to the hiring manager by name if you can find it.<br>- Mention the person who referred you, with their permission.<br>- Proofread for the company name. Copying the wrong company name is a common mistake.<br><br>Save a template, but customize paragraph one and two for each application. Ten minutes of tailoring is usually enough.<br><br>---<br>We're Growx Tech IT. We help OPT &amp; H-1B IT professionals with resumes and interview prep.<br>If you'd like a free resume review, the email is in our profile. (General info, not legal advice.)",
+      "date": "Sun, 13 Dec 2026 19:14:21 +0530"
+    },
+    {
       "id": "1027-20261212191429",
       "title": "How to talk about a project in an interview without rambling",
       "subreddit": "u_Growx_Tech",
@@ -133,18 +140,11 @@
       "subreddit": "u_Growx_Tech",
       "body": "Before accepting an offer during OPT, these questions are worth asking (and verifying with your DSO/attorney):<br><br>- Is the employer enrolled in E-Verify? (Required for STEM OPT.)<br>- Will they complete the I-983 training plan with you?<br>- Is the role related to your STEM degree?<br>- Is it a W-2 role with the employer, and do they have a history of filing H-1B petitions?<br>- What's the timeline if they plan to sponsor?<br><br>Asking these upfront avoids painful surprises later.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
       "date": "Tue, 24 Nov 2026 19:13:44 +0530"
-    },
-    {
-      "id": "1008-20261123173814",
-      "title": "Behavioral interview prep: the STAR stories every engineer should have ready",
-      "subreddit": "u_Growx_Tech",
-      "body": "Most behavioral questions can be answered with 6-8 prepared stories. Have one ready for each:<br><br>1. A project you're proud of (impact + numbers)<br>2. A conflict with a teammate and how you resolved it<br>3. A mistake you made and what you changed after<br>4. A time you learned something new quickly<br>5. A tight deadline you met (or missed, and why)<br>6. A time you disagreed with a decision<br>7. A time you helped someone else succeed<br><br>Write each in STAR format (Situation, Task, Action, Result), keep each under 2 minutes, and always end with the result. Then map them to the company's values.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
-      "date": "Mon, 23 Nov 2026 17:38:14 +0530"
     }
   ],
   "month": "2026-12",
-  "month_count": 14,
-  "date": "2026-12-12",
+  "month_count": 15,
+  "date": "2026-12-13",
   "posted_today": 1,
   "target": 1
 }
