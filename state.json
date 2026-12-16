@@ -2,6 +2,13 @@
   "start_date": "2026-11-14",
   "feed": [
     {
+      "id": "1032-20261217040402",
+      "title": "Turning a class or capstone project into strong resume bullets",
+      "subreddit": "u_Growx_Tech",
+      "body": "Many early-career candidates undersell their academic projects. With the right wording, a capstone can read like real engineering work.<br><br>Step 1: Name the problem. What was the project supposed to do, and for whom?<br><br>Step 2: List what you personally built. Be specific about your part, not the whole team's.<br><br>Step 3: Name the tools. Languages, frameworks, cloud services, databases, testing tools.<br><br>Step 4: Describe the outcome honestly. Did it handle a certain data size, pass a demo, reduce manual steps, or get used by classmates? If you don't have numbers, describe scope instead.<br><br>Example structure:<br>Built [feature] using [tools] to [solve problem], handling [scope or result].<br><br>Tips:<br>- Put the project under a \"Projects\" section with a short title and date.<br>- Link it in your profile or portfolio rather than pasting long descriptions.<br>- Be ready to explain every line in an interview, including what you would change.<br><br>A well-explained project shows initiative, which matters a lot when your work history is short.<br><br>---<br>We're Growx Tech IT. We help OPT &amp; H-1B IT professionals with resumes and interview prep.<br>If you'd like a free resume review, the email is in our profile. (General info, not legal advice.)",
+      "date": "Thu, 17 Dec 2026 04:04:02 +0530"
+    },
+    {
       "id": "1031-20261216191435",
       "title": "How to prepare for a live coding round without freezing up",
       "subreddit": "u_Growx_Tech",
@@ -133,18 +140,11 @@
       "subreddit": "u_Growx_Tech",
       "body": "If you're on H-1B and get laid off, time matters. General things people discuss with their attorneys:<br><br>- Your exact last day of employment (the date matters for any grace period).<br>- Your options: new employer filing, change of status, or other paths - this depends on your case.<br>- Collect documents: pay stubs, I-797, offer letters, termination letter.<br>- Tell your network immediately. Referrals move faster than applications.<br>- Speak to an immigration attorney as early as possible.<br><br>Stay calm, act fast, and get professional advice for your situation.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
       "date": "Sun, 29 Nov 2026 17:14:54 +0530"
-    },
-    {
-      "id": "1012-20261128161541",
-      "title": "A 4-week plan to get interview-ready for mid-level IT roles",
-      "subreddit": "u_Growx_Tech",
-      "body": "A simple plan we suggest:<br><br>Week 1: Fix your resume and LinkedIn. Pick 1 target role. Make a list of 40 target companies.<br>Week 2: Brush up core skills for that role (DSA basics, SQL, system design or cloud, depending on the role). 1 hour a day.<br>Week 3: Practice. 3 mock interviews (friends, peers, or free platforms). Record yourself answering behavioral questions.<br>Week 4: Apply + network daily. 5 targeted applications and 3 referral requests per day.<br><br>Consistency matters more than intensity. What would you change for your field?<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
-      "date": "Sat, 28 Nov 2026 16:15:41 +0530"
     }
   ],
   "month": "2026-12",
-  "month_count": 18,
-  "date": "2026-12-16",
+  "month_count": 19,
+  "date": "2026-12-17",
   "posted_today": 1,
-  "target": 1
+  "target": 2
 }
