@@ -2,6 +2,13 @@
   "start_date": "2026-11-14",
   "feed": [
     {
+      "id": "1031-20261216191435",
+      "title": "How to prepare for a live coding round without freezing up",
+      "subreddit": "u_Growx_Tech",
+      "body": "Live coding rounds test how you think out loud, not only whether the code runs.<br><br>Before the interview:<br>- Practice on a plain editor without autocomplete, since many interview tools have none.<br>- Solve problems out loud at home. It feels awkward at first, but it builds the habit.<br>- Review the basics in your main language: string handling, maps, sorting, and common edge cases.<br><br>During the interview:<br>- Restate the problem in your own words and confirm the inputs and outputs.<br>- Ask about edge cases: empty input, duplicates, very large values.<br>- Describe a simple approach first, even if it is slow. Then improve it.<br>- Write small, readable functions with clear names.<br>- Test your code by walking through one normal example and one edge case.<br><br>If you get stuck:<br>- Say what you are trying and where you are unsure.<br>- Ask whether a hint is fine. Interviewers often prefer that to long silence.<br><br>A calm, clear process often leaves a better impression than a perfect answer delivered in silence.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
+      "date": "Wed, 16 Dec 2026 19:14:35 +0530"
+    },
+    {
       "id": "1030-20261215191427",
       "title": "Following up on a job application without being annoying",
       "subreddit": "u_Growx_Tech",
@@ -133,18 +140,11 @@
       "subreddit": "u_Growx_Tech",
       "body": "A simple plan we suggest:<br><br>Week 1: Fix your resume and LinkedIn. Pick 1 target role. Make a list of 40 target companies.<br>Week 2: Brush up core skills for that role (DSA basics, SQL, system design or cloud, depending on the role). 1 hour a day.<br>Week 3: Practice. 3 mock interviews (friends, peers, or free platforms). Record yourself answering behavioral questions.<br>Week 4: Apply + network daily. 5 targeted applications and 3 referral requests per day.<br><br>Consistency matters more than intensity. What would you change for your field?<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
       "date": "Sat, 28 Nov 2026 16:15:41 +0530"
-    },
-    {
-      "id": "1011-20261126173935",
-      "title": "Why your resume isn't getting interviews (quick self-check)",
-      "subreddit": "u_Growx_Tech",
-      "body": "Answer these honestly:<br><br>- Does your resume show numbers? (users, %, time saved, $)<br>- Does it match the job title you're applying for?<br>- Are the top 3 skills from the job description on page 1?<br>- Is it readable by ATS (simple format, standard headings)?<br>- Are you applying within the first 48 hours of a job being posted?<br>- Are at least 20% of your applications via referrals?<br><br>If you answered \"no\" to 2+ of these, that's where to start.<br><br>---<br>We're Growx Tech IT. We help OPT &amp; H-1B IT professionals with resumes and interview prep.<br>If you'd like a free resume review, the email is in our profile. (General info, not legal advice.)",
-      "date": "Thu, 26 Nov 2026 17:39:35 +0530"
     }
   ],
   "month": "2026-12",
-  "month_count": 17,
+  "month_count": 18,
   "date": "2026-12-16",
-  "posted_today": 0,
+  "posted_today": 1,
   "target": 1
 }
