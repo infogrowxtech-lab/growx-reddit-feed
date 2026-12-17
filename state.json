@@ -2,6 +2,13 @@
   "start_date": "2026-11-14",
   "feed": [
     {
+      "id": "1033-20261217150159",
+      "title": "A short checklist before you click apply on any job",
+      "subreddit": "u_Growx_Tech",
+      "body": "Applying to many roles is normal, but a quick check before each one can improve your response rate.<br><br>Before you apply, ask:<br>1. Do I match most of the must-have skills? You do not need every item, but the core ones matter.<br>2. Is the posting recent? Older postings may already be in late stages.<br>3. Does my resume use the same key terms as the job description where they honestly apply?<br>4. Is my most relevant experience near the top of the resume?<br>5. Have I checked whether anyone in my network works there and could refer me?<br>6. Did I save a copy of the job description? Postings often disappear before the interview.<br>7. Have I logged the application in my tracker with the date and source?<br><br>After you apply:<br>- Note when you plan to follow up.<br>- If there's a recruiter or hiring manager visible on LinkedIn, consider a short, polite note.<br><br>Five focused applications often do more than twenty rushed ones. Quality and tracking make the process easier to manage.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
+      "date": "Thu, 17 Dec 2026 15:01:59 +0530"
+    },
+    {
       "id": "1032-20261217040402",
       "title": "Turning a class or capstone project into strong resume bullets",
       "subreddit": "u_Growx_Tech",
@@ -133,18 +140,11 @@
       "subreddit": "u_Growx_Tech",
       "body": "Patterns that come up again and again:<br><br>- Projects section is often stronger than experience - put it higher if so.<br>- \"Familiar with 20 technologies\" hurts. List what you can actually discuss in an interview.<br>- Every bullet should answer \"so what?\" - what changed because of your work.<br>- Remove coursework once you have real projects.<br>- Link to GitHub only if the repos have READMEs and are clean.<br>- One typo can cost you. Read it out loud before sending.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
       "date": "Wed, 02 Dec 2026 19:13:40 +0530"
-    },
-    {
-      "id": "1013-20261129171454",
-      "title": "H-1B layoff: things to check quickly (general info, not legal advice)",
-      "subreddit": "u_Growx_Tech",
-      "body": "If you're on H-1B and get laid off, time matters. General things people discuss with their attorneys:<br><br>- Your exact last day of employment (the date matters for any grace period).<br>- Your options: new employer filing, change of status, or other paths - this depends on your case.<br>- Collect documents: pay stubs, I-797, offer letters, termination letter.<br>- Tell your network immediately. Referrals move faster than applications.<br>- Speak to an immigration attorney as early as possible.<br><br>Stay calm, act fast, and get professional advice for your situation.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
-      "date": "Sun, 29 Nov 2026 17:14:54 +0530"
     }
   ],
   "month": "2026-12",
-  "month_count": 19,
+  "month_count": 20,
   "date": "2026-12-17",
-  "posted_today": 1,
+  "posted_today": 2,
   "target": 2
 }
