@@ -2,6 +2,13 @@
   "start_date": "2026-11-14",
   "feed": [
     {
+      "id": "1034-20261218145152",
+      "title": "How to prepare for a phone screen with a recruiter",
+      "subreddit": "u_Growx_Tech",
+      "body": "The recruiter screen is often the first filter. It is usually short, but preparation makes a big difference.<br><br>What recruiters typically want to know:<br>- A quick summary of your background<br>- Why you are interested in this role<br>- Your core skills and recent projects<br>- Your availability and start date<br>- Work authorization questions<br>- Salary expectations<br><br>How to prepare:<br>- Re-read the job description and pick two or three points that match your experience.<br>- Practice a 60-second summary of your background.<br>- Research a reasonable salary range for the role and location using public salary sources.<br>- Prepare an honest, simple answer about work authorization. If you are unsure how to describe your status, confirm with your DSO or an immigration attorney ahead of time.<br>- Have a question ready about the team or next steps.<br><br>During the call:<br>- Find a quiet place with good signal.<br>- Keep answers short and clear. Recruiters often have many calls in a day.<br>- Ask about the interview process and timeline before you hang up.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
+      "date": "Fri, 18 Dec 2026 14:51:52 +0530"
+    },
+    {
       "id": "1033-20261217150159",
       "title": "A short checklist before you click apply on any job",
       "subreddit": "u_Growx_Tech",
@@ -133,18 +140,11 @@
       "subreddit": "u_Growx_Tech",
       "body": "1. Current/last job title<br>2. Company names<br>3. Years of experience in the key skill<br>4. Location / work authorization<br>5. Skills that match the job description<br><br>Everything else is read only if these 5 pass. Make them easy to find at the top of your resume.<br><br>---<br>We're Growx Tech IT. We help OPT &amp; H-1B IT professionals with resumes and interview prep.<br>If you'd like a free resume review, the email is in our profile. (General info, not legal advice.)",
       "date": "Wed, 02 Dec 2026 19:13:40 +0530"
-    },
-    {
-      "id": "1014-20261202191340",
-      "title": "What I learned reviewing a lot of junior developer resumes",
-      "subreddit": "u_Growx_Tech",
-      "body": "Patterns that come up again and again:<br><br>- Projects section is often stronger than experience - put it higher if so.<br>- \"Familiar with 20 technologies\" hurts. List what you can actually discuss in an interview.<br>- Every bullet should answer \"so what?\" - what changed because of your work.<br>- Remove coursework once you have real projects.<br>- Link to GitHub only if the repos have READMEs and are clean.<br>- One typo can cost you. Read it out loud before sending.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
-      "date": "Wed, 02 Dec 2026 19:13:40 +0530"
     }
   ],
   "month": "2026-12",
-  "month_count": 20,
-  "date": "2026-12-17",
-  "posted_today": 2,
+  "month_count": 21,
+  "date": "2026-12-18",
+  "posted_today": 1,
   "target": 2
 }
