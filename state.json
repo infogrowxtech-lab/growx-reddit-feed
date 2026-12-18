@@ -2,6 +2,13 @@
   "start_date": "2026-11-14",
   "feed": [
     {
+      "id": "1035-20261218191438",
+      "title": "Using GitHub to support your job search (without overdoing it)",
+      "subreddit": "u_Growx_Tech",
+      "body": "A clean GitHub profile can support your resume, but recruiters rarely have time to dig deep. Make the important parts easy to find.<br><br>Profile basics:<br>- Use a clear photo or neutral avatar and your real name.<br>- Write a short bio: your role focus and main tech stack.<br>- Pin three to six repositories that best represent your skills.<br><br>For each pinned repository:<br>- Add a README with what the project does, how to run it, and the tech used.<br>- Include a screenshot or short description of the output.<br>- Remove secrets, keys, and personal data from the code and history.<br>- Keep the folder structure tidy.<br><br>What matters less:<br>- The green contribution graph. Consistency is nice but not essential.<br>- The number of repositories. A few good ones beat many unfinished ones.<br><br>What to avoid:<br>- Copying tutorial projects without changes. If you followed a tutorial, extend it with your own feature and say so.<br><br>Link your GitHub on your resume and LinkedIn, and be ready to walk through any pinned project in an interview.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
+      "date": "Fri, 18 Dec 2026 19:14:38 +0530"
+    },
+    {
       "id": "1034-20261218145152",
       "title": "How to prepare for a phone screen with a recruiter",
       "subreddit": "u_Growx_Tech",
@@ -133,18 +140,11 @@
       "subreddit": "u_Growx_Tech",
       "body": "Instead of guessing, use public data:<br><br>- Public LCA disclosure data (from the US Department of Labor) shows which employers filed for which roles and salaries.<br>- H-1B employer data hubs show petition history by employer.<br>- LinkedIn: search for people with your target title at a company and see if they studied abroad - a rough signal.<br>- Glassdoor / Blind discussions about sponsorship policy (treat as anecdotal).<br><br>Build a shortlist from data, then focus your networking there. Much better hit rate than applying everywhere.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
       "date": "Thu, 03 Dec 2026 10:17:40 +0530"
-    },
-    {
-      "id": "1015-20261202191340",
-      "title": "Recruiter POV: what they actually check in the first 10 seconds",
-      "subreddit": "u_Growx_Tech",
-      "body": "1. Current/last job title<br>2. Company names<br>3. Years of experience in the key skill<br>4. Location / work authorization<br>5. Skills that match the job description<br><br>Everything else is read only if these 5 pass. Make them easy to find at the top of your resume.<br><br>---<br>We're Growx Tech IT. We help OPT &amp; H-1B IT professionals with resumes and interview prep.<br>If you'd like a free resume review, the email is in our profile. (General info, not legal advice.)",
-      "date": "Wed, 02 Dec 2026 19:13:40 +0530"
     }
   ],
   "month": "2026-12",
-  "month_count": 21,
+  "month_count": 22,
   "date": "2026-12-18",
-  "posted_today": 1,
+  "posted_today": 2,
   "target": 2
 }
