@@ -2,6 +2,13 @@
   "start_date": "2026-11-14",
   "feed": [
     {
+      "id": "1036-20261219191429",
+      "title": "How to handle a take-home assignment",
+      "subreddit": "u_Growx_Tech",
+      "body": "Take-home assignments let you show your work in a more relaxed setting, but they can also take over your week if you are not careful.<br><br>Before you start:<br>- Confirm the deadline and the expected time commitment.<br>- Ask any clarifying questions early, in one message.<br>- Read the requirements twice and list what must be done versus what is optional.<br><br>While working:<br>- Get a simple working version first, then improve it.<br>- Write clear names and small functions.<br>- Add a few tests for the main logic.<br>- Commit in small steps with meaningful messages.<br><br>Before submitting:<br>- Write a README covering how to run it, your main decisions, trade-offs, and what you would do with more time.<br>- Run it from a clean setup to make sure it works.<br>- Check for leftover debug code or hardcoded secrets.<br><br>Be ready to discuss it. Many companies follow up with a review call where you explain your choices and extend the solution.<br><br>If the assignment seems far larger than the stated time, it's fine to scope it down and explain what you prioritized.<br><br>---<br>We're Growx Tech IT. We help OPT &amp; H-1B IT professionals with resumes and interview prep.<br>If you'd like a free resume review, the email is in our profile. (General info, not legal advice.)",
+      "date": "Sat, 19 Dec 2026 19:14:29 +0530"
+    },
+    {
       "id": "1035-20261218191438",
       "title": "Using GitHub to support your job search (without overdoing it)",
       "subreddit": "u_Growx_Tech",
@@ -133,18 +140,11 @@
       "subreddit": "u_Growx_Tech",
       "body": "Gaps happen - visa transitions, layoffs, family, study. How to handle it:<br><br>- Keep it short and honest: one sentence on why.<br>- Focus on what you did during the gap: courses, certifications, projects, freelancing.<br>- Move the conversation forward: \"That's why I'm excited about this role.\"<br><br>Never lie about dates. Background checks catch it, and honesty builds trust.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
       "date": "Fri, 04 Dec 2026 19:13:56 +0530"
-    },
-    {
-      "id": "1016-20261203101740",
-      "title": "How to research which companies actually sponsor (free methods)",
-      "subreddit": "u_Growx_Tech",
-      "body": "Instead of guessing, use public data:<br><br>- Public LCA disclosure data (from the US Department of Labor) shows which employers filed for which roles and salaries.<br>- H-1B employer data hubs show petition history by employer.<br>- LinkedIn: search for people with your target title at a company and see if they studied abroad - a rough signal.<br>- Glassdoor / Blind discussions about sponsorship policy (treat as anecdotal).<br><br>Build a shortlist from data, then focus your networking there. Much better hit rate than applying everywhere.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
-      "date": "Thu, 03 Dec 2026 10:17:40 +0530"
     }
   ],
   "month": "2026-12",
-  "month_count": 22,
+  "month_count": 23,
   "date": "2026-12-19",
-  "posted_today": 0,
+  "posted_today": 1,
   "target": 1
 }
