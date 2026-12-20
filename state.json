@@ -2,6 +2,13 @@
   "start_date": "2026-11-14",
   "feed": [
     {
+      "id": "1038-20261221020111",
+      "title": "How to compare two job offers beyond the base salary",
+      "subreddit": "u_Growx_Tech",
+      "body": "When you have more than one offer, base pay is only part of the picture. A simple side-by-side comparison helps you decide clearly.<br><br>Things to compare:<br>- Base salary and any bonus structure<br>- Equity or stock, and how it vests<br>- Health, dental and vision coverage, and your share of premiums<br>- Retirement plan and any employer match<br>- Paid time off and holidays<br>- Remote, hybrid or onsite expectations, and commute<br>- Team, manager and the work you'd actually do<br>- Learning opportunities and growth path<br>- Company stability and how the team is funded<br><br>For visa holders, also consider:<br>- Whether the employer has supported work authorization processes before<br>- Questions about timelines or transfers, which you should confirm with an immigration attorney rather than assume<br><br>How to decide:<br>- Write down your top three priorities before comparing.<br>- Score each offer against those priorities.<br>- If one offer is close but lower, it's reasonable to ask the other employer politely whether there is flexibility.<br><br>The best offer is the one that fits your goals for the next few years, not only the largest number.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
+      "date": "Mon, 21 Dec 2026 02:01:11 +0530"
+    },
+    {
       "id": "1037-20261220191434",
       "title": "Informational interviews: a simple way to learn and build contacts",
       "subreddit": "u_Growx_Tech",
@@ -133,18 +140,11 @@
       "subreddit": "u_Growx_Tech",
       "body": "Many international candidates accept the first offer out of fear. A few points:<br><br>- Research the salary range for the role and city (public LCA wage data helps).<br>- Respond to the offer with appreciation first, then ask: \"Is there flexibility on the base?\"<br>- Negotiate on more than salary: sign-on bonus, start date, training budget, relocation.<br>- Get the final offer in writing.<br><br>Being respectful and data-backed rarely costs you an offer.<br><br>---<br>We're Growx Tech IT. We help OPT &amp; H-1B IT professionals with resumes and interview prep.<br>If you'd like a free resume review, the email is in our profile. (General info, not legal advice.)",
       "date": "Sat, 05 Dec 2026 17:12:35 +0530"
-    },
-    {
-      "id": "1018-20261205051452",
-      "title": "Free ways to build US experience while job hunting on OPT",
-      "subreddit": "u_Growx_Tech",
-      "body": "A few ideas people use to stay active (check with your DSO that any activity meets OPT rules for your case):<br><br>- Open-source contributions with a visible track record<br>- Volunteering for nonprofits that need tech help, in a role related to your degree<br>- Freelance/contract work in your field (confirm how to document it)<br>- Building and shipping a small product with real users<br>- Certifications relevant to your target role (AWS, Azure, etc.)<br><br>Documenting what you do matters - keep records of dates, hours and responsibilities.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
-      "date": "Sat, 05 Dec 2026 05:14:52 +0530"
     }
   ],
   "month": "2026-12",
-  "month_count": 24,
-  "date": "2026-12-20",
+  "month_count": 25,
+  "date": "2026-12-21",
   "posted_today": 1,
-  "target": 1
+  "target": 2
 }
