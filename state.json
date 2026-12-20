@@ -2,6 +2,13 @@
   "start_date": "2026-11-14",
   "feed": [
     {
+      "id": "1037-20261220191434",
+      "title": "Informational interviews: a simple way to learn and build contacts",
+      "subreddit": "u_Growx_Tech",
+      "body": "An informational interview is a short conversation with someone in a role or company you're interested in. The goal is to learn, not to ask for a job.<br><br>How to find people:<br>- Alumni from your university on LinkedIn<br>- Former classmates or colleagues<br>- People who post about their work in your field<br><br>A simple message:<br>\"Hi [Name], I'm a [your role] exploring [area]. I saw your work at [company] and would value 15 minutes to hear how you got into this role. Happy to work around your schedule.\"<br><br>Good questions to ask:<br>- What does a typical week look like for you?<br>- Which skills matter most on your team?<br>- What do you wish you knew when you started?<br>- Is there anyone else you'd suggest I talk to?<br><br>After the call:<br>- Send a thank-you message the same day.<br>- Note what you learned in your tracker.<br>- Share an update later if you act on their advice.<br><br>Over time, these conversations can lead to referrals naturally, because people remember those who listened and followed up.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
+      "date": "Sun, 20 Dec 2026 19:14:34 +0530"
+    },
+    {
       "id": "1036-20261219191429",
       "title": "How to handle a take-home assignment",
       "subreddit": "u_Growx_Tech",
@@ -133,18 +140,11 @@
       "subreddit": "u_Growx_Tech",
       "body": "A few ideas people use to stay active (check with your DSO that any activity meets OPT rules for your case):<br><br>- Open-source contributions with a visible track record<br>- Volunteering for nonprofits that need tech help, in a role related to your degree<br>- Freelance/contract work in your field (confirm how to document it)<br>- Building and shipping a small product with real users<br>- Certifications relevant to your target role (AWS, Azure, etc.)<br><br>Documenting what you do matters - keep records of dates, hours and responsibilities.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
       "date": "Sat, 05 Dec 2026 05:14:52 +0530"
-    },
-    {
-      "id": "1017-20261204191356",
-      "title": "Interview tip: how to explain a gap in your resume",
-      "subreddit": "u_Growx_Tech",
-      "body": "Gaps happen - visa transitions, layoffs, family, study. How to handle it:<br><br>- Keep it short and honest: one sentence on why.<br>- Focus on what you did during the gap: courses, certifications, projects, freelancing.<br>- Move the conversation forward: \"That's why I'm excited about this role.\"<br><br>Never lie about dates. Background checks catch it, and honesty builds trust.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
-      "date": "Fri, 04 Dec 2026 19:13:56 +0530"
     }
   ],
   "month": "2026-12",
-  "month_count": 23,
+  "month_count": 24,
   "date": "2026-12-20",
-  "posted_today": 0,
+  "posted_today": 1,
   "target": 1
 }
