@@ -2,6 +2,13 @@
   "start_date": "2026-11-14",
   "feed": [
     {
+      "id": "1039-20261221191422",
+      "title": "Building a 30-60-90 day plan to stand out in final interviews",
+      "subreddit": "u_Growx_Tech",
+      "body": "In final rounds, showing how you'd approach your first few months can help you stand out. A short 30-60-90 day outline does this well.<br><br>First 30 days: learn<br>- Understand the codebase, tools and deployment process.<br>- Meet teammates and key partners.<br>- Pick up a few small tickets to learn the workflow.<br><br>Days 31-60: contribute<br>- Take ownership of medium-sized tasks.<br>- Start improving one area you've noticed, such as tests or documentation.<br>- Ask for feedback from your manager.<br><br>Days 61-90: add value<br>- Lead a small feature or improvement end to end.<br>- Share what you learned with the team.<br>- Set goals for the next quarter with your manager.<br><br>How to use it:<br>- Keep it to one page or a few talking points.<br>- Base it on what you learned about the team during interviews.<br>- Bring it up when asked how you'd get started, or near the end of the interview.<br><br>Even a rough plan shows that you think ahead and care about making an impact.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
+      "date": "Mon, 21 Dec 2026 19:14:22 +0530"
+    },
+    {
       "id": "1038-20261221020111",
       "title": "How to compare two job offers beyond the base salary",
       "subreddit": "u_Growx_Tech",
@@ -133,18 +140,11 @@
       "subreddit": "u_Growx_Tech",
       "body": "Send within 24 hours:<br><br>Subject: Thank you - [Role] interview<br><br>Hi [Name],<br>Thank you for your time today. I enjoyed learning about [specific project/team challenge]. Our discussion about [topic] made me even more excited about the role, especially because of my experience with [relevant skill/result].<br>Please let me know if I can share anything else.<br>Best,<br>[Name]<br><br>Short, specific, and it reminds them of one strong point about you.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
       "date": "Sun, 06 Dec 2026 17:09:53 +0530"
-    },
-    {
-      "id": "1019-20261205171235",
-      "title": "Salary negotiation for visa holders: yes, you can negotiate",
-      "subreddit": "u_Growx_Tech",
-      "body": "Many international candidates accept the first offer out of fear. A few points:<br><br>- Research the salary range for the role and city (public LCA wage data helps).<br>- Respond to the offer with appreciation first, then ask: \"Is there flexibility on the base?\"<br>- Negotiate on more than salary: sign-on bonus, start date, training budget, relocation.<br>- Get the final offer in writing.<br><br>Being respectful and data-backed rarely costs you an offer.<br><br>---<br>We're Growx Tech IT. We help OPT &amp; H-1B IT professionals with resumes and interview prep.<br>If you'd like a free resume review, the email is in our profile. (General info, not legal advice.)",
-      "date": "Sat, 05 Dec 2026 17:12:35 +0530"
     }
   ],
   "month": "2026-12",
-  "month_count": 25,
+  "month_count": 26,
   "date": "2026-12-21",
-  "posted_today": 1,
+  "posted_today": 2,
   "target": 2
 }
