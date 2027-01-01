@@ -2,6 +2,13 @@
   "start_date": "2026-11-14",
   "feed": [
     {
+      "id": "1040-20270101191437",
+      "title": "Keeping your skills sharp during a long job search",
+      "subreddit": "u_Growx_Tech",
+      "body": "A long search can be draining. Keeping a small, steady learning routine helps your confidence and gives you fresh material for interviews.<br><br>Ideas that work well:<br>- Pick one skill that appears often in job descriptions you want, and study it for a few weeks.<br>- Build a small project with it and document what you learned.<br>- Practice a few coding or SQL problems each week instead of cramming.<br>- Read engineering blogs from companies you're targeting to learn their tools and challenges.<br>- Contribute small fixes to open source projects, such as documentation or tests.<br><br>Keep it sustainable:<br>- Set a simple weekly goal rather than a daily one.<br>- Balance learning with applications and networking.<br>- Take real breaks. Rest improves interview performance.<br><br>Use it in interviews:<br>- When asked what you've been doing, describe what you learned and built.<br>- Mention a recent project as proof you stay current.<br><br>Progress during a search counts, even when offers take time.<br><br>---<br>We're Growx Tech IT. We help OPT &amp; H-1B IT professionals with resumes and interview prep.<br>If you'd like a free resume review, the email is in our profile. (General info, not legal advice.)",
+      "date": "Fri, 01 Jan 2027 19:14:37 +0530"
+    },
+    {
       "id": "1039-20261221191422",
       "title": "Building a 30-60-90 day plan to stand out in final interviews",
       "subreddit": "u_Growx_Tech",
@@ -133,18 +140,11 @@
       "subreddit": "u_Growx_Tech",
       "body": "Sending the same resume everywhere is one of the most common reasons applications go quiet. You don't need to rewrite it each time. Here is a quick system.<br><br>1. Keep a master resume with every project, tool and achievement you have, even if it runs three pages.<br>2. For each job description, highlight the top five skills or tools that appear more than once.<br>3. Reorder your summary line so the first three keywords match those skills, but only if you genuinely have them.<br>4. Move the most relevant project to the top of each role section.<br>5. Remove bullets that have nothing to do with the role. Shorter and focused beats long and generic.<br>6. Check that tool names match the posting exactly, for example \"Amazon Web Services\" vs \"AWS\". Use both if space allows.<br>7. Save each version with the company name so you know what you sent before the interview.<br><br>After a few rounds you will have three or four base versions (for example backend, data, cloud) that need only light edits.<br><br>Never add skills you can't discuss confidently in an interview. Tailoring is about emphasis, not invention.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
       "date": "Mon, 07 Dec 2026 18:30:09 +0530"
-    },
-    {
-      "id": "1020-20261206170953",
-      "title": "The follow-up email after an interview (template)",
-      "subreddit": "u_Growx_Tech",
-      "body": "Send within 24 hours:<br><br>Subject: Thank you - [Role] interview<br><br>Hi [Name],<br>Thank you for your time today. I enjoyed learning about [specific project/team challenge]. Our discussion about [topic] made me even more excited about the role, especially because of my experience with [relevant skill/result].<br>Please let me know if I can share anything else.<br>Best,<br>[Name]<br><br>Short, specific, and it reminds them of one strong point about you.<br><br>---<br>What would you add? Follow u/Growx_Tech for more US IT job-search tips. (General info, not legal advice.)",
-      "date": "Sun, 06 Dec 2026 17:09:53 +0530"
     }
   ],
   "month": "2027-01",
-  "month_count": 0,
+  "month_count": 1,
   "date": "2027-01-01",
-  "posted_today": 0,
+  "posted_today": 1,
   "target": 1
 }
